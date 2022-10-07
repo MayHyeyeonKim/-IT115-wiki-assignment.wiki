@@ -7,3 +7,5 @@ However, in order to install the operating system on a PC, it was necessary to p
 [Naver Knowledge Encyclopedia] Windows XP [Windows XP] (Dusan Encyclopedia, Doosan Encyclopedia)
 
 # 📑Windows XP in 2021 - 20 Years Later
+
+<li><a href="https://www.youtube.com/watch?v=PtMcwp3nlBI&t=52s">📑Windows XP in 2021 - 20 Years Later</li>
