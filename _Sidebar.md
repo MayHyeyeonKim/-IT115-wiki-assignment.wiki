@@ -5,6 +5,7 @@
         <li><a href="https://www.youtube.com/watch?v=PtMcwp3nlBI">🖥Windows XP in 2021 - 20 Years Later</a></li>
         <li><a href="https://en.wikipedia.org/wiki/Windows_XP">📑Windows XP From Wikipedia</a></li>
         <li><a href="https://edu.gcfglobal.org/en/windowsxp/the-windows-xp-desktop/1/">📑[Windows XP]The Windows XP Desktop</a></li>
+        <li><img href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/main/Screen%20Shot%202022-10-06%20at%207.58.37%20PM.png" width="800" height="900"/>System requirements for Windows XP</li>
     </ul>
 <h1> Pages</h1>
     <details>
