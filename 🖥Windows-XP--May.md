@@ -28,4 +28,5 @@ However, in order to install the operating system on a PC, it was necessary to p
 
 
 
-#이미지 : ![System requirements](https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/main/srq2.png)
+# System requirements
+ ![System requirements](https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/main/srq2.png)
