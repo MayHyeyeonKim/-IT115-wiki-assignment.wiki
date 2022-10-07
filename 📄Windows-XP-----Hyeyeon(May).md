@@ -1,4 +1,6 @@
 # Windows XP
+<h1><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/🏠Home>🏠Home</a></h1>
+<h1>GROUP 3</h1>
 ## 
 <ul>
         <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/_Sidebar">🖥Windows XP</a></li>
