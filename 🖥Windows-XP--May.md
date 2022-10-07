@@ -24,7 +24,7 @@ However, in order to install the operating system on a PC, it was necessary to p
 # 🔗Windows XP editions
 
 <li><a href="https://en.wikipedia.org/wiki/Windows_XP_editions">Windows XP editions</a></li>
- ![Windows XP editions](https://en.wikipedia.org/wiki/Windows_XP_editions#/media/File:XP-Editions.svg)
+ ![Windows XP editions](https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/main/editions2.png)
 
 # System requirements
  ![System requirements](https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/main/srq2.png)
