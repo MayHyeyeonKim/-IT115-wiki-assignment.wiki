@@ -22,11 +22,11 @@
             🧸members
         </summary>
         <ul>
-            <li><a href="http://naver.com">1. Hana</a></li>
-            <li><a href="http://naver.com">2. Kina</a></li>
-            <li><a href="http://naver.com">3. Mike</a></li>
-            <li><a href="http://naver.com">4. David</a></li>
-            <li><a href="http://naver.com">5. Jonathan</a></li>
+            <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information">1. Hana</a></li>
+            <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information">2. Kina</a></li>
+            <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information">3. Mike</a></li>
+            <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information">4. David</a></li>
+            <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information">5. Jonathan</a></li>
             <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information">6. May</a></li>
         </ul>
     </details>
