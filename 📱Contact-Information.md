@@ -1,7 +1,7 @@
 ## Contact Us:
 
 ### Member1 
-Name : Hyeyeon Kim<br>
-Email : hkim7963@gmail.com<br>
-Github : [Hyeyeon(May)'s Github](https://github.com/MayHyeyeonKim)<br>
-Indeed : [Hyeyeon(May)'s Indeed](https://www.linkedin.com/in/hyeyeon-kim-07a9131a6)/<br>
+✔️ Name : Hyeyeon Kim<br>
+✔️ Email : hkim7963@gmail.com<br>
+✔️ Github : [Hyeyeon(May)'s Github](https://github.com/MayHyeyeonKim)<br>
+✔️ Indeed : [Hyeyeon(May)'s Indeed](https://www.linkedin.com/in/hyeyeon-kim-07a9131a6)<br>
