@@ -6,14 +6,14 @@ The feature was the integration of multiple applications. It has a hub function 
 However, in order to install the operating system on a PC, it was necessary to provide personal information such as mail address, country, and city and then go through the process of obtaining authentication. Microsoft ended technical support for XP in April 2014.
 [Naver Knowledge Encyclopedia] Windows XP [Windows XP] (Dusan Encyclopedia, Doosan Encyclopedia)
 
-# 📑Windows XP in 2021 - 20 Years Later
+# 🔗Windows XP in 2021 - 20 Years Later
 
-<li><a href="https://www.youtube.com/watch?v=PtMcwp3nlBI&t=52s">📑Windows XP in 2021 - 20 Years Later</li>
+<li><a href="https://www.youtube.com/watch?v=PtMcwp3nlBI&t=52s">Windows XP in 2021 - 20 Years Later</li>
 
-# 📑Windows XP From Wikipedia
+# 🔗Windows XP From Wikipedia
 
-<li><a href="https://en.wikipedia.org/wiki/Windows_XP">📑Windows XP From Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Windows_XP">Windows XP From Wikipedia</a></li>
 
-# 📑[Windows XP]The Windows XP Desktop
+# 🔗[Windows XP]The Windows XP Desktop
 
-<li><a href="https://edu.gcfglobal.org/en/windowsxp/the-windows-xp-desktop/1/">📑[Windows XP]The Windows XP Desktop</a></li>
+<li><a href="https://edu.gcfglobal.org/en/windowsxp/the-windows-xp-desktop/1/">[Windows XP]The Windows XP Desktop</a></li>
