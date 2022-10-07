@@ -23,11 +23,11 @@
         </summary>
         <ul>
             <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information#member1">1. Hana</a></li>
-            <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information#member2">2. Kina</a></li>
+            <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information#member2">2. May</a></li>
             <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information#member3">3. Mike</a></li>
             <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information#member4">4. David</a></li>
             <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information#member5">5. Jonathan</a></li>
-            <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information#member6">6. May</a></li>
+
         </ul>
     </details>
         
