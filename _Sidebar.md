@@ -27,7 +27,6 @@
             <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information#member3">3. Mike</a></li>
             <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information#member4">4. David</a></li>
             <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information#member5">5. Jonathan</a></li>
-
         </ul>
     </details>
         
