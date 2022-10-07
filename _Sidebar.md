@@ -27,7 +27,7 @@
             <li><a href="http://naver.com">3. Mike</a></li>
             <li><a href="http://naver.com">4. David</a></li>
             <li><a href="http://naver.com">5. Jonathan</a></li>
-            <li><a href="http://naver.com">6. May</a></li>
+            <li><a href="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/wiki/📱Contact-Information">6. May</a></li>
         </ul>
     </details>
         
