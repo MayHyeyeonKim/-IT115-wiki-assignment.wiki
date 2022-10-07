@@ -5,3 +5,5 @@ The feature was the integration of multiple applications. It has a hub function 
 
 However, in order to install the operating system on a PC, it was necessary to provide personal information such as mail address, country, and city and then go through the process of obtaining authentication. Microsoft ended technical support for XP in April 2014.
 [Naver Knowledge Encyclopedia] Windows XP [Windows XP] (Dusan Encyclopedia, Doosan Encyclopedia)
+
+# 📑Windows XP in 2021 - 20 Years Later
