@@ -1,4 +1,4 @@
-[Home Page](https://github.com/cshimm/IT115-Wiki-Group-3/wiki)
+[Home Page](https://github.com/cshimm/IT115-Wiki-Group-3/wiki)</br>
 [Page 1 Title Goes Here](https://github.com/cshimm/IT115-Wiki-Group-3/wiki/Page-1:-Early-Windows) - By: 
 [Page 2 Title Goes Here](https://github.com/cshimm/IT115-Wiki-Group-3/wiki/Page-2---Windows-95---Windows-97---Genet-Gebru) - By: Genet
 [Page 3 Title Goes Here](https://github.com/cshimm/IT115-Wiki-Group-3/wiki/Page-3-:-Windows-XP_May) - By: May
