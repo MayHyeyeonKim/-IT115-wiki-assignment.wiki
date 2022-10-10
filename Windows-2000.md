@@ -12,24 +12,17 @@ It is still very stable between Pentium III computers and operating systems, and
 <li><a href="https://namu.wiki/w/Windows%202000">Windows 2000</a></li>
 
 
-# 🔗Windows XP in 2021 - 20 Years Later
+# 🔗What Is Windows 2000?
 
-<li><a href="https://www.youtube.com/watch?v=PtMcwp3nlBI&t=52s">Windows XP in 2021 - 20 Years Later</li>
+<li><a href="https://www.youtube.com/watch?v=ktbY0M-ZIpU">What Is Windows 2000?</li>
 
 # 🔗Windows 2000 From Wikipedia
 
-<li><a href="https://en.wikipedia.org/wiki/Windows_XP">Windows XP From Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Windows_2000P">Windows 2000 From Wikipedia</a></li>
 
-# 🔗[Windows 2000]The Windows 2000 Desktop
+# 🔗Windows 2000 Downloads
 
-<li><a href="https://edu.gcfglobal.org/en/windowsxp/the-windows-xp-desktop/1/">[Windows XP]The Windows XP Desktop</a></li>
+<li><a href="https://winworldpc.com/product/windows-nt-2000/final">[Windows XP]Windows 2000 Downloads</a></li>
 
-# 🔗Windows 2000 editions
- ![Windows XP editions](https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/main/editions2.png)
-
-<li><a href="https://en.wikipedia.org/wiki/Windows_XP_editions">Windows XP editions</a></li>
-
-
-
-# System requirements
- ![System requirements](https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/main/srq2.png)
+# 🔗Windows 2000 Twenty years of an OS legend Part 1
+<li><a href="https://www.youtube.com/watch?v=rnTf24ysN7s">Windows 2000 Twenty years of an OS legend Part 1</a></li>
