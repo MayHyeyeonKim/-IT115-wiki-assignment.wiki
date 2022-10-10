@@ -7,8 +7,9 @@ Although it was not a home operating system developed for general users, it bega
 
 It is still very stable between Pentium III computers and operating systems, and most of the bank's CD/ATM operating systems have been Windows 2000. Busan Metro transportation card charging devices also used Windows 2000 until 2018. From December 2018 to February 2019, most of them have been replaced with new devices, making it difficult to see them now.It is easy to recognize because the newly replaced device uses a 16:9 ratio screen and older devices using Windows 2000 use a 4:3 ratio monitor. In addition, there is a touch effect, so most of the touch effects are Windows 7 and Windows Embedded POSReady 7. Pentium II to Pentium III (below 800 MHz) & memory When Windows XP is installed on a computer with 256 MB of memory, the system is slow due to system limitations, and Windows 95/98 has many hardware that is not supported and is vulnerable to security. Although it was discontinued in the past, Windows 2000 is suitable for these systems. It can be operated in Pentium Classic to MMX (P5 architecture), but it is too much to use. In the 2000s, it was also widely used as an operating system for PC for equipment control in broadcasting stations.
 
-[Namu wiki] Windows 2000 [Windows 2000] (Namu wiki)
-<li><a href="[https://terms.naver.com/entry.naver?docId=1216901&cid=40942&categoryId=31851">[Naver Knowledge Encyclopedia](https://namu.wiki/w/Windows%202000)] Windows 2000</li>
+[Namu wiki] Windows 2000 [Windows 2000](Namu wiki)
+
+<li><a href="[https://terms.naver.com/entry.naver?docId=1216901&cid=40942&categoryId=31851"(https://namu.wiki/w/Windows%202000)]> Windows 2000</li>
 
 
 # 🔗Windows XP in 2021 - 20 Years Later
