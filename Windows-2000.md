@@ -21,6 +21,10 @@ It is still very stable between Pentium III computers and operating systems, and
 
 <li><a href="https://en.wikipedia.org/wiki/Windows_2000">Windows 2000 From Wikipedia</a></li>
 
+
+***
+
+
  ![Wanna downloads?](https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/main/Screen%20Shot%202022-10-09%20at%209.54.16%20PM.png)
 # 🔗Windows 2000 Downloads
 
