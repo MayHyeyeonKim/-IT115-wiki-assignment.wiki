@@ -4,7 +4,7 @@ Member1 - Leader
 
 ✔️ Name : Cameron Shimmin <br/>
 📩 Email : <br/>
-🐱 Github : [Cameron's Github]https://github.com/cshimm/<br/>
+🐱 Github : [Cameron's Github](https://github.com/cshimm/)<br/>
 🦋 LinkedIn :  <br/>
 
 Member2
