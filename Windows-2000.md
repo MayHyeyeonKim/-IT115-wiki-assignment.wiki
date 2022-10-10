@@ -9,7 +9,7 @@ It is still very stable between Pentium III computers and operating systems, and
 
 [Namu wiki] Windows 2000 [Windows 2000](Namu wiki)
 
-<li><a href="https://namu.wiki/w/Windows%202000">Windows 2000</a></li>
+<li><a href="https://namu.wiki/w/Windows%202000">[Namu wiki] Windows 2000</a></li>
 
 
 # 🔗What Is Windows 2000?
