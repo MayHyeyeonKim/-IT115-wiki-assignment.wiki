@@ -9,7 +9,7 @@ It is still very stable between Pentium III computers and operating systems, and
 
 [Namu wiki] Windows 2000 [Windows 2000](Namu wiki)
 
-<li><a href="[https://terms.naver.com/entry.naver?docId=1216901&cid=40942&categoryId=31851"(https://namu.wiki/w/Windows%202000)]> Windows 2000</li>
+<li><a href="https://namu.wiki/w/Windows%202000">Windows 2000</a></li>
 
 
 # 🔗Windows XP in 2021 - 20 Years Later
