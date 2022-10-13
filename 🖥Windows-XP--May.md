@@ -30,3 +30,4 @@ However, in order to install the operating system on a PC, it was necessary to p
 
 # System requirements
  ![System requirements](https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/main/srq2.png)
+<img src="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/main/srq2.png" width=650 />
