@@ -26,7 +26,7 @@ It is still very stable between Pentium III computers and operating systems, and
 
 ***
 
-<img src="[image_url.png](https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/master/windows2000CD.png)" width=350 alignment=left />
+<img src="image_url.png](https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/master/windows2000CD.png" width=350 alignment=left />
  ![Wanna downloads?](https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/main/Screen%20Shot%202022-10-09%20at%209.54.16%20PM.png)
 # 🔗Windows 2000 Downloads
 
