@@ -1,5 +1,8 @@
 # 📄Windows 2000
  ![Have you seen it before?](https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/main/Screen%20Shot%202022-10-09%20at%209.52.03%20PM.png)
+
+<img src="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/master/Screen%20Shot%202022-10-09%20at%209.52.03%20PM.png/2362px-Windows_Logo_%281992-2001%29.svg.png" width=200 align=right />
+
 Windows 2000 (Windows 2000) was the operating system of Microsoft in the Windows NT family, released on February 17, 2000 for retail use after a pre-release to companies in late December 1999, and in early March, about three weeks later, in early March. The code name and version name is NT 5.0. On the other hand, it seems to have been called Memphis NT.[11] After the first beta version of NT 5.0 was released in 1997, the naming changed over time to NT 5.0 → 2000. The build number is 5.0.2195.1, Service Pack 4 (5.0.2195.6717) is the last version, and extended support was terminated in July 2010. In short, it's Win2K. For reference, K is Kilo (kilo) and is an SI prefix meaning 10's three-square (1000), where K of 2K is written as a suffix, i.e. 2×1000.
 
 Windows 2000 was developed for office/workstation/server, and is a highly reliable version of NT kernel OS that is easy to use for end users. Older versions of Windows NT 4.0 lack support for plug-and-play, DirectX, USB, and more, making it quite inconvenient to use.
