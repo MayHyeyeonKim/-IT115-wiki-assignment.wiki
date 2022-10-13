@@ -22,7 +22,7 @@ However, in order to install the operating system on a PC, it was necessary to p
 <li><a href="https://edu.gcfglobal.org/en/windowsxp/the-windows-xp-desktop/1/">[Windows XP]The Windows XP Desktop</a></li>
 
 # 🔗Windows XP editions
-<img src="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/master/editions2.png" width=600 alignment=center />
+<img src="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/master/editions2.png" width=600 alignment=middle />
 
 <li><a href="https://en.wikipedia.org/wiki/Windows_XP_editions">Windows XP editions</a></li>
 
