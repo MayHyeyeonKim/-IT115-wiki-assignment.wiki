@@ -25,9 +25,8 @@ It is still very stable between Pentium III computers and operating systems, and
 
 
 ***
-
-<img src="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/master/windows2000CD.png" width=350 alignment=left />
 # 🔗Windows 2000 Downloads
+<img src="https://github.com/MayHyeyeonKim/-IT115-wiki-assignment/blob/master/windows2000CD.png" width=350 alignment=left />
 
 <li><a href="https://winworldpc.com/product/windows-nt-2000/final">[Windows XP]Windows 2000 Downloads</a></li>
 
